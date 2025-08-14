@@ -1,0 +1,109 @@
+.login-bg {
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  background: #0a2342;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.login-home-icon {
+  position: absolute; /* pour la fixer en haut à gauche */
+  top: 24px;
+  left: 24px;
+  z-index: 2;
+  height: 40px;
+  display: inline-block;
+  text-decoration: none;
+}
+.login-home-icon img {
+  height: 100%;
+}
+
+.login-container {
+  margin: 0 auto;
+  position: center;
+  margin-top: 60px;
+  background: rgba(30, 50, 80, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.12);
+  padding: 48px 40px 40px 40px;
+  max-width: 420px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-title {
+  color: #fff;
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+  text-align: center;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.login-input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.login-input {
+  width: 320px;
+  padding: 0.9rem 2.8rem 0.9rem 2.8rem;
+  border-radius: 1.5rem;
+  border: none;
+  background: #e5e5e5;
+  font-size: 1.1rem;
+  font-weight: 500;
+  outline: none;
+  color: #222;
+  box-sizing: border-box;
+}
+
+.login-icon {
+  position: absolute;
+  font-size: 1.6rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #3ba9fc;
+  color: #fff;
+  border-radius: 50%;
+  width: 2.3rem;
+  height: 2.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-icon.user {
+  left: -1.2rem;
+}
+
+.login-icon.lock {
+  right: -1.2rem;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 0.9rem 0;
+  border-radius: 1.5rem;
+  border: none;
+  background: #3ba9fc;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.login-btn:hover {
+  background: #1d8be0;
+}

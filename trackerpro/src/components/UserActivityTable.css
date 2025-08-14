@@ -1,0 +1,98 @@
+/* Style général du wrapper */
+.user-activity-wrapper {
+  width: 77vw; /* largeur totale de la fenêtre */
+  max-width: 100%; /* évite tout dépassement horizontal */
+  padding: 1rem 2rem; /* un peu de marge intérieure */
+  box-sizing: border-box; /* inclut le padding dans la largeur */
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.user-activity-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.user-activity-table-container {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.user-activity-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.user-activity-th, .user-activity-td {
+  padding: 16px 32px;
+  text-align: center;
+}
+
+.user-activity-th {
+  background: #f7fafc;
+  font-size: 0.95rem;
+  color: #555;
+  font-weight: 500;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.user-activity-th-border, .user-activity-td-border {
+  border-right: 2px solid #e5e7eb;
+}
+
+.user-activity-td {
+  font-size: 1rem;
+  color: #333;
+  background: #fff;
+}
+
+/* Correction ici : nom de classe pour texte vide */
+.user-activity-empty {
+  color: #aaa;
+  font-style: italic;
+}
+
+.user-activity-img {
+  max-width: 180px;
+  max-height: 120px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+}
+
+.user-activity-link {
+  color: #2563eb;
+  text-decoration: underline;
+  word-break: break-all;
+}
+.user-web-horizontal {
+  padding: 16px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  overflow-x: auto;
+}
+
+.web-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+  overflow-x: auto;
+}
+
+.web-cell {
+  min-width: 200px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #333;
+  background: #f7fafc;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  word-break: break-word;
+}

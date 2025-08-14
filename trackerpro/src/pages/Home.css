@@ -1,0 +1,112 @@
+/* GLOBAL */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background: #0a2342;
+  overflow-x: hidden;
+}
+
+/* CONTAINER PRINCIPAL */
+.home-bg-main {
+  height: 100vh;
+  width: 100%;
+  background: #0a2342;
+  overflow: hidden;
+  
+}
+
+/* BARRE DE LOGO */
+.home-logo-bar {
+  display: flex;
+  align-items: center;
+  padding: 10px 0 0 10px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.home-logo-img {
+  height: 200px; /* Réduit pour éviter de pousser l'écran */
+  margin-right: 12px;
+}
+
+
+/* CENTRAGE CONTENU */
+.home-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+  width: 100%;
+}
+
+.home-title {
+  color: #fff;
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  letter-spacing: 2px;
+  text-transform: lowercase;
+}
+
+.home-signin {
+  color: #3ba9fc;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+/* BOUTONS */
+.home-btns {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.home-btn {
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 0.75rem 2.5rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.home-btn.admin {
+  background: #fff;
+  color: #222;
+}
+
+.home-btn.admin:hover {
+  background: #e5e5e5;
+}
+
+.home-btn.user {
+  background: #3ba9fc;
+  color: #fff;
+}
+
+.home-btn.user:hover {
+  background: #1d8be0;
+}
+
+/* VAGUE BAS DE PAGE */
+.home-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%; /* corrige le débordement */
+  height: auto;
+  z-index: 1;
+  opacity: 0.2;
+  pointer-events: none;
+}
